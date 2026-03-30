@@ -1,0 +1,71 @@
+{
+  "name": "rams-document-builder",
+  "version": "1.0.0",
+  "description": "RAMS Document Builder - combine Method Statements and Risk Assessments into a single PDF pack",
+  "main": "electron/main.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "electron:dev": "concurrently \"vite\" \"wait-on http://localhost:3456 && electron .\"",
+    "electron:build": "vite build && electron-builder",
+    "electron:pack": "vite build && electron-builder --dir",
+    "electron:preview": "vite build && electron ."
+  },
+  "author": "",
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {
+    "mammoth": "^1.8.0",
+    "pdf-lib": "^1.17.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "electron": "^33.3.1",
+    "electron-builder": "^25.1.8",
+    "vite": "^6.2.4",
+    "wait-on": "^8.0.3"
+  },
+  "build": {
+    "appId": "com.rams.document-builder",
+    "productName": "RAMS Document Builder",
+    "directories": {
+      "output": "build"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "templates/**/*"
+    ],
+    "extraResources": [
+      {
+        "from": ".",
+        "to": "templates",
+        "filter": ["templates.json", "*.docx"]
+      }
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": ["x64"]
+        },
+        {
+          "target": "portable",
+          "arch": ["x64"]
+        }
+      ],
+      "icon": null
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "RAMS Document Builder",
+      "installerLanguages": ["en_US"]
+    }
+  }
+}

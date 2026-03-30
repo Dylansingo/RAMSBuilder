@@ -1,0 +1,33 @@
+# Builds the Windows installer in GitHub's cloud — no terminal on your PC.
+# After it runs: Actions tab → latest workflow run → Artifacts → download the zip (contains the .exe files).
+
+name: Build Windows installer
+
+on:
+  # Run manually: GitHub repo → Actions → "Build Windows installer" → Run workflow
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build app and installer
+        run: npm run electron:build
+
+      - name: Upload installer artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: RAMS-Document-Builder-Windows
+          path: build/*.exe

@@ -1,0 +1,86 @@
+{
+  "methodStatement": {
+    "displayName": "Project Method Statement",
+    "filename": "Project method statement Rev2.docx"
+  },
+  "riskAssessments": [
+    {
+      "id": "control-panel-commissioning",
+      "displayName": "Control Panel Commissioning and Testing",
+      "filename": "RISK ASSESSMENT -Control Panel Commissioning and Testing R3.docx",
+      "order": 1
+    },
+    {
+      "id": "clamp-test",
+      "displayName": "Clamp Test",
+      "filename": "RISK ASSESSMENT Clamp Test R1.docx",
+      "order": 2
+    },
+    {
+      "id": "step-down-transformer",
+      "displayName": "Control Panel Commissioning & Testing Using Step Down Transformer",
+      "filename": "RISK ASSESSMENT Control Panel Commissioning & Testing Using Step Down Transformer R2.docx",
+      "order": 3
+    },
+    {
+      "id": "step-up-transformer",
+      "displayName": "Control Panel Commissioning Using Step Up Transformer",
+      "filename": "RISK ASSESSMENT Control Panel Commissioning Using Step Up Transformer R2.docx",
+      "order": 4
+    },
+    {
+      "id": "manual-handling",
+      "displayName": "General Manual Handling",
+      "filename": "RISK ASSESSMENT General Manual Handling R1.docx",
+      "order": 5
+    },
+    {
+      "id": "hand-held-power-tools",
+      "displayName": "Hand Held Power Tools",
+      "filename": "RISK ASSESSMENT Hand Held Power Tools R1.docx",
+      "order": 6
+    },
+    {
+      "id": "industrial-ladders",
+      "displayName": "Use of Industrial Grade Ladders",
+      "filename": "RISK ASSESSMENT Use of Industrial Grade Ladders.docx",
+      "order": 7
+    },
+    {
+      "id": "mewps",
+      "displayName": "Use of MEWPs (Scissors and Boom)",
+      "filename": "RISK ASSESSMENT Use of MEWPs (Scissors and Boom) R1a.docx",
+      "order": 8
+    },
+    {
+      "id": "mobile-tower-scaffold",
+      "displayName": "Use of Mobile Tower Scaffold",
+      "filename": "RISK ASSESSMENT Use of Mobile Tower Scaffold R2.docx",
+      "order": 9
+    },
+    {
+      "id": "step-ladders",
+      "displayName": "Use of Step Ladders",
+      "filename": "RISK ASSESSMENT Use of Step Ladders R1.docx",
+      "order": 10
+    },
+    {
+      "id": "podiums",
+      "displayName": "Use of Podiums",
+      "filename": "RISK ASSESSMENT Use Podiums R1.docx",
+      "order": 11
+    },
+    {
+      "id": "working-at-height-roof",
+      "displayName": "Working at Height - Roof Plant Deck",
+      "filename": "RISK ASSESSMENT Working at height - Roof Plant deck R1.docx",
+      "order": 12
+    },
+    {
+      "id": "asbestos",
+      "displayName": "Working With Asbestos",
+      "filename": "RISK ASSESSMENT Working With Asbestos R1.docx",
+      "order": 13
+    }
+  ]
+}

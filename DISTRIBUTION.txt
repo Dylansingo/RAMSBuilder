@@ -1,0 +1,35 @@
+RAMS Document Builder — how people get the app (no terminal for normal users)
+================================================================================
+
+WHO GETS WHAT
+-------------
+• Site staff / most users:
+  They only run "RAMS Document Builder Setup *.exe" (or the portable .exe).
+  They do NOT install Node.js and do NOT type anything in a command prompt.
+
+• IT / whoever prepares the installer (once per release):
+  BEFORE ANY BUILD — critical:
+    Every template file listed in templates.json (.docx) must live in the
+    SAME folder as templates.json and build-installer.cmd (project root). Subfolders are
+    NOT used. Names must match exactly. If you build with no templates there, the .exe
+    will install but generation will fail.
+
+  Option A — Cloud build (no local terminal):
+    Put this project on GitHub (including all .docx templates in the repo or the
+    workflow cannot package them), open Actions → "Build Windows installer" → run
+    workflow → download the artifact ZIP.
+
+  Option B — One PC with Node.js:
+    Copy all template .docx into the project root, then double-click build-installer.cmd.
+    It checks for .docx before and after the build. Installers are in the "build" folder.
+
+WHAT TO SHARE
+-------------
+Share only the files from the "build" folder (after a successful build), e.g.:
+  • RAMS Document Builder Setup <version>.exe   ← normal install
+  • RAMS Document Builder <version>.exe           ← portable (optional)
+
+REQUIREMENTS ON USER PCs
+------------------------
+• Windows 64-bit
+• Microsoft Word installed (the app uses Word to merge documents)
